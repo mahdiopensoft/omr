@@ -1,0 +1,38 @@
+/* Print-accuracy stylesheet for OMR sheets.
+ * Import once in your app entry (main.ts): `import '@/omr/styles/print.css'`.
+ * On screen the SVG sits inside your normal layout; on print, only the
+ * `.omr-sheet` element is emitted, at exact A4 (or configured) size, 1:1. */
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff !important;
+  }
+  body * {
+    visibility: hidden !important;
+  }
+  .omr-sheet,
+  .omr-sheet * {
+    visibility: visible !important;
+  }
+  .omr-sheet {
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    /* SVG already has width/height in mm, so no scaling needed. */
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  /* Force each sheet onto its own page when multiple are stacked. */
+  .omr-sheet + .omr-sheet {
+    page-break-before: always;
+    break-before: page;
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "omr-templates",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Print-accurate Vue 3 + TypeScript OMR answer-sheet templates (mm units).",
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "dependencies": {
+    "jsbarcode": "^3.11.6",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.5"
+  }
+}

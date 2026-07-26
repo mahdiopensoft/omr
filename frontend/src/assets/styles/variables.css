@@ -1,0 +1,114 @@
+/* 
+ * Core Design System Tokens 
+ * المستوحاة من صفحة تسجيل الدخول الفاخرة
+ */
+
+:root {
+  /* =========================================
+     1. Color Palette (تدرجات الألوان)
+     ========================================= */
+  
+  /* Primary Blues (from login-button and laser scan) */
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-light: #60a5fa;
+  --color-primary-lighter: #3b82f6;
+  --color-primary-bg: rgba(37, 99, 235, 0.05);
+
+  /* Neutrals & Borders */
+  --color-bg-body: #f4f7fc; /* radial-gradient(120% 120% at 50% 20%, #f4f7fc 0%, #dbe4f0 100%) */
+  --color-bg-surface: #ffffff;
+  --color-bg-input: #f8fafc;
+  
+  --color-border: #d8e2ef;
+  --color-border-hover: #2563eb;
+  --color-border-light: #e2e8f0;
+
+  /* Typography Colors */
+  --color-text-main: #1e293b;
+  --color-text-secondary: #889fc6;
+  --color-text-muted: #a0aec0;
+  
+  /* Status Colors */
+  --color-error: #ef4444;
+  --color-error-bg: #fee2e2;
+  --color-success: #10b981;
+  --color-success-bg: #d1fae5;
+  --color-warning: #f59e0b;
+  --color-info: #3b82f6;
+
+  /* =========================================
+     2. Shadows (ظلال عضوية 3D)
+     ========================================= */
+  
+  /* The signature premium card shadow from LoginView */
+  --shadow-premium: 
+    0 0 0 6px #edf2f7,
+    0 20px 45px rgba(37, 99, 235, 0.14),
+    0 4px 15px rgba(15, 23, 42, 0.08),
+    inset 0 2px 4px rgba(255, 255, 255, 0.9);
+
+  --shadow-premium-hover: 
+    0 0 0 6px #e2e8f0,
+    0 25px 55px rgba(37, 99, 235, 0.18),
+    0 8px 25px rgba(15, 23, 42, 0.12),
+    inset 0 2px 4px rgba(255, 255, 255, 0.9);
+
+  /* Button active shadow */
+  --shadow-btn: 
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.2),
+    0 4px 12px rgba(37, 99, 235, 0.2);
+
+  --shadow-btn-hover: 
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.2),
+    0 8px 20px rgba(37, 99, 235, 0.3);
+
+  /* Input active shadow */
+  --shadow-input-focus: 
+    inset 0 2px 4px rgba(37, 99, 235, 0.02),
+    0 0 10px rgba(37, 99, 235, 0.08);
+
+  --shadow-input-error: 
+    inset 0 2px 4px rgba(239, 68, 68, 0.02),
+    0 0 10px rgba(239, 68, 68, 0.12);
+
+  /* =========================================
+     3. Geometry & Spacing
+     ========================================= */
+  
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+  
+  --height-input: 58px; /* Standardize input and button heights */
+
+  /* =========================================
+     4. Typography & Fonts
+     ========================================= */
+  --font-family: 'Almarai', 'Cairo', sans-serif;
+}
+
+/* =========================================
+   Dark Mode Tokens (Optional/Prepared)
+   ========================================= */
+html.dark {
+  --color-bg-body: #0f172a;
+  --color-bg-surface: #1e293b;
+  --color-bg-input: #0f172a;
+  
+  --color-border: #334155;
+  --color-border-light: #1e293b;
+  
+  --color-text-main: #f8fafc;
+  --color-text-secondary: #94a3b8;
+  
+  --shadow-premium: 
+    0 0 0 6px #0f172a,
+    0 20px 45px rgba(0, 0, 0, 0.5),
+    inset 0 1px 1px rgba(255, 255, 255, 0.05);
+
+  --shadow-premium-hover: 
+    0 0 0 6px #1e293b,
+    0 25px 55px rgba(0, 0, 0, 0.6),
+    inset 0 1px 1px rgba(255, 255, 255, 0.1);
+}

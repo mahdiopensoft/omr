@@ -1,0 +1,14 @@
+# Ignore all model weights (too large for Git)
+*.safetensors
+*.pdparams
+*.pth
+*.bin
+*.onnx
+*.pt
+
+# Keep config/readme files
+!README.md
+!*.json
+!*.yml
+!*.yaml
+!*.txt

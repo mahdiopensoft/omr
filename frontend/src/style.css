@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cairo:wght@400;500;600;700;800&display=swap');
+@plugin "tailwindcss-primeui";
+
+@theme {
+  --font-sans: 'Almarai', 'Cairo', sans-serif;
+  --font-family: 'Almarai', 'Cairo', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply antialiased bg-surface-50 text-surface-900;
+    font-family: var(--font-family);
+    direction: rtl;
+  }
+}
